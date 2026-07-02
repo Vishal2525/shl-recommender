@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+rank-bm25
+python-dotenv
+anthropic
+groq
+requests
+beautifulsoup4
+tenacity
